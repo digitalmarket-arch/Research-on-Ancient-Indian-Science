@@ -16,3 +16,10 @@
 10. **एस.जी. दाणी (TIFR, 2012)** — *"Ancient Indian Mathematics – A Conspectus"*, *Resonance* 17(3), `https://www.ias.ac.in/article/fulltext/reso/017/03/0236-0246` — *प्रकरण 1, 3 एवं 4।*
 11. **ए.के. बाग (2012)** — *"Mādhava—A Great Kerala Mathematician of Medieval Times"*, *IJHS* 47(4), `https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_7_AKBag.pdf` — *प्रकरण 3।*
 12. **GRETIL (SUB Göttingen)** — *आर्यभटीय* (शुक्ल 1976) एवं *ब्राह्मस्फुटसिद्धान्त* (द्विवेदी/हयाशी) आलोचनात्मक संस्कृत पाठ — *प्रकरण 1 एवं 2 के मूल श्लोकों का सत्यापन।*
+
+## क्षेत्र 2: खगोल विज्ञान से संबद्ध स्रोत
+
+13. **एस.एन. सेन (1970)** — *"Influence of Indian Science on Other Culture Areas"*, *IJHS* 5(2), पृ. 332–346, `https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol05_2_11_SNSen.pdf` — *प्रकरण 5 एवं 6 (ज़ीज अल-सिंदहिंद, अरिन, एडेलार्ड ऑफ़ बाथ 1126 ई., इंग्लैंड 1428 ई., तांग चीन के तीन भारतीय परिवार व जिउझी ली 718 ई.)।*
+14. **जियांग शियाओ-युआन (1998)** — *"Indian Astronomy in Ancient China"*, *Highlights of Astronomy* 11B (IAU / Cambridge Univ. Press), पृ. 703–704, `https://www.cambridge.org/core/services/aop-cambridge-core/content/view/956EEDDBBC2D5E66E002D2375B8B1778/S1539299600018517a.pdf/indian_astronomy_in_ancient_china.pdf` — *प्रकरण 6 (नवग्रह पंचांग 718 ई. के स्रोत पञ्चसिद्धान्तिका व खण्डखाद्यक)।*
+15. **के. रामसुब्रमण्यम एवं एम.एस. श्रीराम (2011)** — *Tantrasaṅgraha of Nīlakaṇṭha Somayājī* (Springer/HBA), एवं **एम.एस. श्रीराम (2025)** — *"Essentials of Indian Astronomy"*, *Bhāvanā* 9(4) — *प्रकरण 7 (नीलकण्ठ का भू-सूर्यकेंद्रित मॉडल बनाम टाइको ब्राहे)।*
+16. **बी.वी. सुब्बारायप्पा एवं के.वी. शर्मा (1985)** — *Indian Astronomy: A Source-Book*, अ. 22 (*गोलसार* 3.15–28) तथा **संस्कृत विकिस्रोत *सूर्यसिद्धान्त* 1.62** — *प्रकरण 5 एवं 7 के मूल संस्कृत श्लोकों का सत्यापन।*

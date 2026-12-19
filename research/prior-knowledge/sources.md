@@ -17,3 +17,13 @@
 11. **आर. श्रीधरन (TIFR, 1996)** — *"Non European Roots of Mathematics: Setting the Record Straight"*, *Resonance* 1(6), `https://www.ias.ac.in/article/fulltext/reso/001/06/0090-0093` — *प्रकरण 2।*
 12. **डेविड ब्रेसौड (2002)** — *"Was Calculus Invented in India?"*, *The College Mathematics Journal* 33(1), `https://www2.kenyon.edu/Depts/Math/Aydin/Teach/Fall13/128/CalcInvented.pdf` — *प्रकरण 5 एवं 6।*
 13. **के. रामसुब्रमण्यम एवं एम.डी. श्रीनिवास** — *"Development of Calculus in India"*, `https://www.ms.uky.edu/~sohum/ma330/files/india_calculus.pdf` — *प्रकरण 1–6।*
+
+## क्षेत्र 2: खगोल विज्ञान से संबद्ध स्रोत
+
+14. **GRETIL (SUB Göttingen)** — *आर्यभटीय* (के.एस. शुक्ल, INSA 1976) एवं *बृहत्संहिता* (मिचियो यानो व मिज़ुए सुगिता) — *प्रकरण 7 एवं 8।*
+15. **अमर्त्य कुमार दत्त (2006)** — *"Āryabhaṭa and Axial Rotation of Earth"*, *Resonance* 11(4) व 11(5), `https://www.ias.ac.in/article/fulltext/reso/011/04/0056-0074` एवं `.../011/05/0058-0072` — *प्रकरण 7।*
+16. **राजेश कोचर (2010)** — *"Rāhu and Ketu in Mythological and Astronomological Contexts"*, *IJHS* 45(2), `https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol45_2_6_RKochar.pdf`, तथा **के. चन्द्र हरि (2003)** — *IJHS* 38(1) — *प्रकरण 8।*
+17. **के. रामसुब्रमण्यम एवं एम.एस. श्रीराम (2003, 2011)** — *Tantrasaṅgraha* (Springer/HBA 2011) व *IJHS* 38(2), तथा **एम.एस. श्रीराम (2025)** — *Bhāvanā* 9(4) — *प्रकरण 9।*
+18. **लांसलॉट विल्किन्सन एवं पं. बापूदेव शास्त्री (1861)** — *Siddhānta Śiromaṇi: Golādhyāya* (Bibliotheca Indica), तथा **सौरिन रॉय (1975)** — *"Al-Bīrūnī and Hindu Speculations on Gravitation"*, *IJHS* 10(2) — *प्रकरण 10।*
+19. **संस्कृत विकिस्रोत (*सूर्यसिद्धान्त* अ. 1 व *ऋग्वेद* 1.50 सायण भाष्य सहित)**, **डेविड पिंग्री (*Isis* 1963)**, **के.डी. अभ्यंकर व जी.एम. बल्लभ (*IJHS* 31.1, 1996)**, **सुभाष काक (`arXiv:physics/0207026`, 2002)**, **वी.वी. रमन (*Resonance* 16.4, 2011)** एवं **एस.ए. परमहंस (*IJHS* 19.1, 1984)** — *प्रकरण 11 एवं 12।*
+20. **बी.वी. सुब्बारायप्पा एवं के.वी. शर्मा (1985)** — *Indian Astronomy: A Source-Book*, अ. 4 एवं 22 (*WisdomLib*) — *प्रकरण 7, 8, 9 एवं 10।*
