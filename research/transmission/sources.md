@@ -1,0 +1,18 @@
+# स्रोत सूची: विशेष धारा क — ज्ञान का संचरण और श्रेय (Sources)
+
+इस फ़ाइल में विशेष धारा क के अंतर्गत प्रत्यक्ष खोले और पढ़े गए सभी स्रोत दर्ज हैं।
+
+## क्षेत्र 1: गणित से संबद्ध स्रोत
+
+1. **जे.जे. ओ'कॉनर एवं ई.एफ़. रॉबर्टसन (MacTutor, Univ. of St Andrews)** — *"Indian numerals"*, *"A history of Zero"*, *"The Arabic numeral system"*, `https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_numerals/`, `.../Zero/`, `.../Arabic_numerals/` — *प्रकरण 1 एवं 2 (सेवेरस सेबोख्त 662 ई., अल-ख़्वारिज़्मी, अल-उक़्लीदिसी, कोडेक्स विगिलानस 976 ई., फ़िबोनाची 1202 ई.)।*
+2. **बीना चटर्जी (1975)** — *"Al-Bīrūnī and Brahmagupta"*, *IJHS* 10(2), INSA, `https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol10_2_9_BChatterjee.pdf` — *प्रकरण 1 एवं 2 (बग़दाद का सिंदहिंद अनुवाद एवं अल-बिरूनी द्वारा ब्रह्मगुप्त का अध्ययन)।*
+3. **डी.जी. एक्ज़ेल, एस. उक, एच. टच एवं एम.आर. एक्ज़ेल (फ़रवरी 2024)** — *"Revisiting Khmer Stele K-127"*, *The Origin and Significance of Zero*, Brill, `https://brill.com/display/book/9789004691568/BP000027.xml` — *प्रकरण 1 (दक्षिण-पूर्व एशिया में भारतीय शून्य व शकाब्द संचरण, 598 व 682/683 ई.)।*
+4. **अमर्त्य कुमार दत्त (2022)** — *"Mathematics in India Part 3: The Decimal Notation and some Arithmetic Algorithms"*, *Bhāvanā* 6(3), `https://bhavana.org.in/mathematics-in-india-3/` — *प्रकरण 1 एवं 4।*
+5. **आर. श्रीधरन (TIFR, 1996)** — *"Non European Roots of Mathematics: Setting the Record Straight"*, *Resonance* 1(6), `https://www.ias.ac.in/article/fulltext/reso/001/06/0090-0093` — *प्रकरण 2 एवं 4।*
+6. **HoMI (IIT गांधीनगर)** — *"The first sine table"* (`https://historyofmaths.in/explainers/jya/`), *"Piṅgala's mountain"* (`https://historyofmaths.in/explainers/meru/`), *"Mādhava's series for π"* (`https://historyofmaths.in/explainers/madhava/`) — *प्रकरण 2, 3 एवं 4।*
+7. **डी.एफ़. अलमीडा एवं जी.जी. जोसेफ़ (2007/2011)** — *"Kerala Mathematics and Its Possible Transmission to Europe"*, `https://muslimheritage.com/kerala-math-transmission-europe/` — *प्रकरण 3 (जेसुइट संचरण परिकल्पना का पक्ष)।*
+8. **डेविड ब्रेसौड (2002)** — *"Was Calculus Invented in India?"*, *The College Mathematics Journal* 33(1), `https://www2.kenyon.edu/Depts/Math/Aydin/Teach/Fall13/128/CalcInvented.pdf` — *प्रकरण 3 (आलोचना व स्वतंत्र यूरोपीय विकास का पक्ष)।*
+9. **टी. पद्मनाभन (IUCAA, 2012)** — *"Dawn of Science 20: Calculus is Developed in Kerala"*, *Resonance* 17(2), `https://www.ias.ac.in/article/fulltext/reso/017/02/0106-0115` — *प्रकरण 3।*
+10. **एस.जी. दाणी (TIFR, 2012)** — *"Ancient Indian Mathematics – A Conspectus"*, *Resonance* 17(3), `https://www.ias.ac.in/article/fulltext/reso/017/03/0236-0246` — *प्रकरण 1, 3 एवं 4।*
+11. **ए.के. बाग (2012)** — *"Mādhava—A Great Kerala Mathematician of Medieval Times"*, *IJHS* 47(4), `https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol47_4_7_AKBag.pdf` — *प्रकरण 3।*
+12. **GRETIL (SUB Göttingen)** — *आर्यभटीय* (शुक्ल 1976) एवं *ब्राह्मस्फुटसिद्धान्त* (द्विवेदी/हयाशी) आलोचनात्मक संस्कृत पाठ — *प्रकरण 1 एवं 2 के मूल श्लोकों का सत्यापन।*
